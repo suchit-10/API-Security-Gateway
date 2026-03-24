@@ -1,0 +1,21 @@
+{
+  "name": "vaultproxy",
+  "version": "1.0.0",
+  "description": "VaultProxy - API Security Gateway with Real-time Monitoring",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "backend": "node backend.js",
+    "ws-server": "node dashboard-server.js",
+    "dashboard": "cd dashboard && npm run dev",
+    "report": "node report.js",
+    "flagged-report": "node flagged-report.js",
+    "clean": "kill-ports.bat"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "http-proxy-middleware": "^2.0.6",
+    "uuid": "^9.0.0",
+    "ws": "^8.14.2"
+  }
+}
